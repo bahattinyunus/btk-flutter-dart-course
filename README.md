@@ -1,8 +1,5 @@
 # BTK Akademi Flutter ile Mobil Uygulama Geliştirme Eğitimi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![BTK Akademi Flutter Banner](_ASSETS/banner.png)
 
 ## 🚀 Proje Hakkında
